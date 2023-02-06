@@ -1,4 +1,4 @@
-![E-Renaissance](https://github.com/kbventures/ecommerce/blob/main/images/e-renaissance-logo.png#center)
+![E-Renaissance](https://github.com/kbventures/ecommerce/blob/main/images/e-renaissance-logo.png)
 
 Welcome to the E- Renaissance wiki!
 
